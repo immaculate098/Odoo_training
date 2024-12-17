@@ -1,3 +1,3 @@
 # -*- coding: utf-8 -*-
 
-from . import real-estate-property
+from . import real_estate_property
