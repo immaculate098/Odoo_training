@@ -41,14 +41,14 @@
 -->
 
     <!-- Top menu item -->
-<!--
+
     <menuitem name="real-estate" id="real-estate.menu_root"/>
--->
+
     <!-- menu categories -->
-<!--
+
     <menuitem name="Menu 1" id="real-estate.menu_1" parent="real-estate.menu_root"/>
     <menuitem name="Menu 2" id="real-estate.menu_2" parent="real-estate.menu_root"/>
--->
+
     <!-- actions -->
 <!--
     <menuitem name="List" id="real-estate.menu_1_list" parent="real-estate.menu_1"
