@@ -1,0 +1,25 @@
+<odoo>
+    <template id="user_form_page" name="User Form">
+        <t t-call="web.layout">
+            <div class="oe_structure">
+                <form action="/submit/user_form" method="post">
+                    <label for="name">First Name:</label>
+                    <input type="text" name="name" required="true"/>
+                    <label for="second_name">Second Name:</label>
+                    <input type="text" name="second_name" required="true"/>
+                    <label for="message">Message:</label>
+                    <textarea name="message"></textarea>
+                    <label for="contact">Contact:</label>
+                    <input type="text" name="contact" required="true"/>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </t>
+    </template>
+
+    <template id="assets" inherit_id="web.assets_frontend" name="User Form Assets">
+        <xpath expr="." position="inside">
+            <!-- Add CSS or JS if needed -->
+        </xpath>
+    </template>
+</odoo>
