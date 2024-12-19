@@ -1,1 +1,1 @@
-from .import digital_app
+from . import digital_app
