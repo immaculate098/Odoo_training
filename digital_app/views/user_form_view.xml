@@ -1,4 +1,4 @@
-<odoo>
+<!-- <odoo>
     <menuitem id="menu_user_form_root" name="User Form" sequence="10"/>
 
     <menuitem id="menu_user_form" name="Forms"
@@ -38,4 +38,4 @@
         <field name="res_model">user.form</field>
         <field name="view_mode">tree,form</field>
     </record>
-</odoo>
+</odoo> -->

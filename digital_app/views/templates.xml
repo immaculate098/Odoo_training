@@ -1,4 +1,4 @@
-<odoo>
+<!-- <odoo>
     <template id="user_form_page" name="User Form">
         <t t-call="web.layout">
             <div class="oe_structure">
@@ -22,4 +22,4 @@
             <!-- Add CSS or JS if needed -->
         </xpath>
     </template>
-</odoo>
+</odoo> -->
