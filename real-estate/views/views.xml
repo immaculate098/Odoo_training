@@ -7,4 +7,9 @@
         name="REAL ESTATE"
         sequence="0"/>
 
+    <menuitem id="menu_advertisements"
+    name="Advertisement"
+    parent="real_estate_root_menu"
+    sequence="10"/>
+
 </odoo>
