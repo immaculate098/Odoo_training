@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
 
+
+    <record id="action_Real_estate_action" model="ir.actions.act_window">
+            <field name="name">Property</field>
+            <field name="res_model">real_estate_property</field>
+            <field name="view_mode">tree, form</field>
+            
+        </record>
+
    
     <menuitem
         id="real_estate_root_menu"
@@ -11,5 +19,12 @@
     name="Advertisement"
     parent="real_estate_root_menu"
     sequence="10"/>
+
+  <menuitem id="menu_Properties"
+    name="Properties"
+    parent="menu_advertisements"
+    action="action_Real_estate_action"
+    sequence="10"/>
+    
 
 </odoo>
