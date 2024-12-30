@@ -37,7 +37,7 @@
     <record id="action_Real_estate_action" model="ir.actions.act_window">
             <field name="name">Property</field>
             <field name="res_model">real_estate_property</field>
-            <field name="view_mode">tree, form</field>
+            <field name="view_mode">tree,form</field>
             
         </record>
 
