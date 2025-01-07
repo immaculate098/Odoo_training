@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+    <record id="view_account_manager_tree_inherit" model="ir.ui.view">
+        <field name="name">account.manager.tree.inherit</field>
+        <field name="model">account.manager</field>
+         <field name="inherit_id" ref="Account-manager.record_view"/> <!-- Referencing the existing view -->
+        <field name="arch" type="xml">
+            <field name="column4" position="after">
+                <field name="column5"/>
+            </field>
+        </field>
+    </record>
+</odoo>
