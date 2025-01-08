@@ -5,6 +5,7 @@
     'description': 'This module provides a basic table with four columns and rows.',
     'author': 'immaculate',
     'depends': ['base'],
+    'license': 'LGPL-3',  # Specify the license here
     'data': [
         'views/record_view.xml',
     ],
