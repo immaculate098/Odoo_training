@@ -4,7 +4,7 @@
     <record id="view_account_manager_tree_inherit" model="ir.ui.view">
         <field name="name">account.manager.tree.inherit</field>
         <field name="model">account.manager</field>
-         <field name="inherit_id" ref="accountmanager.view_record_tree"/> <!-- Referencing the existing view -->
+         <field name="inherit_id" ref="accountmanager.view_record_tree"/> <!-- Referencing the name of the module where you are getting the model and the id of the view u want to fetch from of that  existing module -->
         <field name="arch" type="xml">
             
             <xpath expr="//field[@name='column4']" position='after'>
