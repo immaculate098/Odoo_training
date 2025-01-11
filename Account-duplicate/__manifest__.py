@@ -7,7 +7,7 @@
     'depends': ['Account-manager'],  # Ensure this matches the technical name of the existing module
     'license': 'LGPL-3',  # Specify the license here
     'data': [
-        'views/account_extension_view.xml',
+        # 'views/account_extension_view.xml',
     ],
     'installable': True,
     'application': False,
