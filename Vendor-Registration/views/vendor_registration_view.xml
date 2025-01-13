@@ -20,7 +20,7 @@
     </record>
     <record id="vendor_registration_action" model="ir.actions.act_window">
     <field name="name">Vendor Registration</field>
-    <field name="res_model">Vendor.registration</field>
+    <field name="res_model">vendor.registration</field>
     <field name="view_mode">form,tree</field>
     </record>
 
