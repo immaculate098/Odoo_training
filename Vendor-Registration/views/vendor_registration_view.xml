@@ -5,7 +5,7 @@
         <field name="name">vendor.registration.form</field>
         <field name="model">vendor.registration</field>
         <field name="arch" type="xml">
-        <form string="Vendor Registration">
+            <form string="Vendor Registration">
                 <sheet>
                     <group>
                         <field name="business_name"/>
@@ -14,15 +14,16 @@
                         <field name="bank_details"/>
                     </group>
                 </sheet>
-            </form>  
-           
+            </form>
         </field>
     </record>
+
     <record id="vendor_registration_action" model="ir.actions.act_window">
-    <field name="name">Vendor Registration</field>
-    <field name="res_model">vendor.registration</field>
-    <field name="view_mode">form,tree</field>
+        <field name="name">Vendor Registration</field>
+        <field name="res_model">vendor.registration</field>
+        <field name="view_mode">form,tree</field>
     </record>
 
-    <menuitem id="menu_vendor_registration" name="Vendor Registration" parent="base.menu_custom" action="vendor_registration_action"/>
+    <menuitem id="menu_vendor_registration" name="Vendor Registration"
+              parent="base.menu_custom" action="vendor_registration_action"/>
 </odoo>
