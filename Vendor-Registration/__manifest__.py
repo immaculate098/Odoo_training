@@ -7,7 +7,7 @@
     'depends': ['base', 'product'],  
     'license': 'LGPL-3',  # Specify the license here
     'data': [
-         'security/ir.model.access.csv',
+        #  'security/ir.model.access.csv',
          'views/vendor_registration_view.xml',
     ],
     'installable': True,
