@@ -6,14 +6,17 @@
         <field name="model">vendor.registration</field>
         <field name="arch" type="xml">
             <form string="Vendor Registration">
-                <sheet>
+                
                     <group>
                         <field name="business_name"/>
                         <field name="owner_name"/>
                         <field name="product_categories" widget="many2many_tags"/>
                         <field name="bank_details"/>
                     </group>
-                </sheet>
+                 <footer>
+                    <button string="Submit" type="object" name="action_submit" class="oe_highlight"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
             </form>
         </field>
     </record>
@@ -22,6 +25,7 @@
         <field name="name">Vendor Registration</field>
         <field name="res_model">vendor.registration</field>
         <field name="view_mode">form,tree</field>
+          <field name="view_id" ref="view_vendor_registration_form"/>
     </record>
     <menuitem id="menu_custom" name="Vendor Registration" sequence="2"
              />
