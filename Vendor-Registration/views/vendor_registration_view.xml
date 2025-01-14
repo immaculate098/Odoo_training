@@ -23,7 +23,9 @@
         <field name="res_model">vendor.registration</field>
         <field name="view_mode">form,tree</field>
     </record>
+    <menuitem id="menu_custom" name="Vendor Registration" sequence="2"
+             />
 
     <menuitem id="menu_vendor_registration" name="Vendor Registration"
-              parent="base.menu_custom" action="vendor_registration_action"/>
+              parent="menu_custom" action="vendor_registration_action"/>
 </odoo>
