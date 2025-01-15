@@ -1,19 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <odoo>
     <record id="view_vendor_registration_form" model="ir.ui.view">
         <field name="name">vendor.registration.form</field>
         <field name="model">vendor.registration</field>
         <field name="arch" type="xml">
             <form string="Vendor Registration">
-                
-                    <group>
-                        <field name="business_name"/>
-                        <field name="owner_name"/>
-                        <field name="product_categories" widget="many2many_tags"/>
-                        <field name="bank_details"/>
-                    </group>
-                 <footer>
+                <group>
+                    <field name="business_name"/>
+                    <field name="owner_name"/>
+                    <field name="product_categories" widget="many2many_tags"/>
+                    <field name="bank_details"/>
+                </group>
+                <footer>
                     <button string="Submit" type="object" name="action_submit" class="oe_highlight"/>
                     <button string="Cancel" class="btn-secondary" special="cancel"/>
                 </footer>
@@ -21,15 +19,27 @@
         </field>
     </record>
 
+    <record id="view_vendor_registration_tree" model="ir.ui.view">
+        <field name="name">vendor.registration.tree</field>
+        <field name="model">vendor.registration</field>
+        <field name="arch" type="xml">
+            <tree string="Registered Vendors">
+                <field name="business_name"/>
+                <field name="owner_name"/>
+                <field name="product_categories"/>
+                <field name="bank_details"/>
+            </tree>
+        </field>
+    </record>
+
     <record id="vendor_registration_action" model="ir.actions.act_window">
         <field name="name">Vendor Registration</field>
         <field name="res_model">vendor.registration</field>
-        <field name="view_mode">form,tree</field>
-          <field name="view_id" ref="view_vendor_registration_form"/>
+        <field name="view_mode">tree,form</field>
+        <field name="view_id" ref="view_vendor_registration_tree"/>
     </record>
-    <menuitem id="menu_custom" name="Vendor Registration" sequence="2"
-             />
 
+    <menuitem id="menu_custom" name="Vendor Registration" sequence="2"/>
     <menuitem id="menu_vendor_registration" name="Vendor Registration"
               parent="menu_custom" action="vendor_registration_action"/>
 </odoo>

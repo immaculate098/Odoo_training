@@ -10,13 +10,14 @@ class VendorRegistration(models.Model):
     bank_details = fields.Text(string = 'Bank Details', required=True)
 
     def action_submit(self):
-        # Custom logic can be added here
+        # Save the record
+        self.ensure_one()
+        # Additional logic can be added here if needed
         
         return {
             'type': 'ir.actions.act_window',
-            'name': 'Vendor Registration',
+            'name': 'Registered Vendors',
             'res_model': 'vendor.registration',
             'view_mode': 'tree,form',
             'target': 'current',
         }
-    
