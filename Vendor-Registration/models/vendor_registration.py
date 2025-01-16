@@ -13,11 +13,16 @@ class VendorRegistration(models.Model):
         # Save the record
         self.ensure_one()
         # Additional logic can be added here if needed
-        
         return {
             'type': 'ir.actions.act_window',
             'name': 'Registered Vendors',
             'res_model': 'vendor.registration',
             'view_mode': 'tree,form',
             'target': 'current',
+        }
+
+    def action_cancel(self):
+        # Logic to cancel or close the form
+        return {
+            'type': 'ir.actions.act_window_close',
         }

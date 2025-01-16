@@ -11,9 +11,9 @@
                     <field name="product_categories" widget="many2many_tags"/>
                     <field name="bank_details"/>
                 </group>
-                <footer>
+                 <footer>
                     <button string="Submit" type="object" name="action_submit" class="oe_highlight"/>
-                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                    <button string="Cancel" type="action" name="action_cancel" class="oe_button_secondary"/>
                 </footer>
             </form>
         </field>
