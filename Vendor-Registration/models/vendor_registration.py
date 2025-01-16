@@ -13,10 +13,10 @@ class VendorRegistration(models.Model):
     product_categories = fields.Many2many('product.category',string='Product Categories')
     bank_details = fields.Text(string = 'Bank Details', required=True)
 
-def action_submit(self):
-    self.ensure_one()
-    self.write({'state': 'submitted'})  # Add this line
-    return {
+    def action_submit(self):
+        self.ensure_one()
+        self.write({'state': 'submitted'})  # Add this line
+        return {
         'type': 'ir.actions.act_window',
         'name': 'Registered Vendors',
         'res_model': 'vendor.registration',
@@ -24,7 +24,7 @@ def action_submit(self):
         'target': 'current',
     }
 
-def action_cancel(self):
+    def action_cancel(self):
         # Logic to cancel or close the form
         return {
             'type': 'ir.actions.act_window_close',
