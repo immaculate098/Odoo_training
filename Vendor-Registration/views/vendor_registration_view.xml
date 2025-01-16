@@ -5,8 +5,21 @@
         <field name="model">vendor.registration</field>
         <field name="arch" type="xml">
             <form string="Vendor Registration">
-                <header>
+                <!-- <header>
                     <field name="state" widget="statusbar" statusbar_visible="draft,submitted"/>
+                </header> -->
+                <header>
+                        <!-- Status Bar -->
+                        <field name="state" widget="statusbar" 
+                               options="{'clickable': '1'}"
+                               statusbar_visible="draft,submitted,cancelled"/>
+                        <!-- Action Buttons -->
+                        <button name="action_submit" string="Submit" 
+                                type="object" class="oe_highlight"
+                                invisible="state != 'draft'"/>
+                        <button name="action_cancel" string="Cancel" 
+                                type="object"
+                                invisible="state == 'cancelled'"/>
                 </header>
                 <sheet>
                     <group>
@@ -16,7 +29,7 @@
                         <field name="bank_details"/>
                     </group>
                 </sheet>
-                <footer>
+                <!-- <footer>
                     <button string="Submit" 
                             type="object" 
                             name="action_submit" 
@@ -24,8 +37,9 @@
                             class="btn-primary"/>
                     <button string="Cancel" 
                             special="cancel" 
+                            name="action_cancel"
                             class="btn-secondary"/>
-                </footer>
+                </footer> -->
             </form>
         </field>
     </record>
