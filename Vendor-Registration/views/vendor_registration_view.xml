@@ -6,15 +6,16 @@
         <field name="arch" type="xml">
             <form string="Vendor Registration">
                 <group>
+                    <field name="state" widget="statusbar"/>  <!-- Add this -->
                     <field name="business_name"/>
                     <field name="owner_name"/>
                     <field name="product_categories" widget="many2many_tags"/>
                     <field name="bank_details"/>
                 </group>
-                 <footer>
-                    <button string="Submit" type="object" name="action_submit" class="oe_highlight"/>
-                     <button string="Cancel" special="cancel" class="oe_button_secondary"/>
-                </footer>
+    <footer>
+        <button string="Submit" type="object" name="action_submit"  states="draft" class="btn-primary"/>
+        <button string="Cancel" special="cancel" class="btn-secondary"/>
+    </footer>
             </form>
         </field>
     </record>
@@ -28,6 +29,7 @@
                 <field name="owner_name"/>
                 <field name="product_categories"/>
                 <field name="bank_details"/>
+                <field name="state"/>  <!-- Add this -->
             </tree>
         </field>
     </record>
