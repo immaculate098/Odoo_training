@@ -13,7 +13,7 @@
                 </group>
                  <footer>
                     <button string="Submit" type="object" name="action_submit" class="oe_highlight"/>
-                    <button string="Cancel" type="action" name="action_cancel" class="oe_button_secondary"/>
+                     <button string="Cancel" special="cancel" class="oe_button_secondary"/>
                 </footer>
             </form>
         </field>
